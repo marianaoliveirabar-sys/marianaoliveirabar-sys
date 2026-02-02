@@ -1,16 +1,30 @@
-## Hi there 👋
+<h1 align="center">Mariana Barbosa</h1>
 
-<!--
-**marianaoliveirabar-sys/marianaoliveirabar-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Aspiring Data Scientist</p>
 
-Here are some ideas to get you started:
+<h2 style="color:#F97316;">About me</h2>
+<p>
+Aspiring Data Scientist developing skills in data analysis and machine learning.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2 style="color:#F97316;">Objective</h2>
+<p>
+Seeking an internship or junior role in Data Science.
+</p>
+
+<h2 style="color:#F97316;">Technical skills</h2>
+<ul>
+  <li>Python</li>
+  <li>pandas</li>
+  <li>SQL</li>
+</ul>
+
+<h2 style="color:#F97316;">Projects</h2>
+<p>
+Projects in progress. More will be added soon.
+</p>
+
+<h2 style="color:#F97316;">Contact</h2>
+<p>
+GitHub https://github.com/marianaoliveirabar-sys
+</p>
